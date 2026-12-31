@@ -38,8 +38,8 @@
 
   /* ---------- Cabecera y menús ---------- */
   const nav = $('.nav'), mega = $('.mega'), bm = $('[data-mega]'), burger = $('.burger'); let y0 = scrollY;
-  const abreMega = v => { if (!mega) return; mega.classList.toggle('si', v); bm.setAttribute('aria-expanded', v); if (v) nav.classList.add('fija'); else nav.classList.toggle('fija', scrollY > 60); };
-  const alBajar = () => { const y = scrollY; nav.classList.toggle('fija', y > 60 || mega.classList.contains('si')); nav.classList.toggle('fuera', y > y0 + 4 && y > 500 && !mega.classList.contains('si') && !raiz.classList.contains('abierto')); if (Math.abs(y - y0) > 4) y0 = y; };
+  const abreMega = v => { if (!mega) return; mega.classList.toggle('si', v); bm.setAttribute('aria-expanded', v); if (v) nav.classList.add('fija'); else nav.classList.toggle('fija', scrollY > (innerWidth < 761 ? 4 : 60)); };
+  const alBajar = () => { const y = scrollY; nav.classList.toggle('fija', y > (innerWidth < 761 ? 4 : 60) || mega.classList.contains('si')); nav.classList.toggle('fuera', y > y0 + 4 && y > 500 && !mega.classList.contains('si') && !raiz.classList.contains('abierto')); if (Math.abs(y - y0) > 4) y0 = y; };
   addEventListener('scroll', alBajar, { passive: true }); alBajar();
   const raton = matchMedia('(hover:hover) and (min-width:1241px)').matches; let espera, abiertoEn = 0;
   bm.addEventListener('click', () => { const v = mega.classList.contains('si'); if (v && performance.now() - abiertoEn < 500) return; abreMega(!v); });
