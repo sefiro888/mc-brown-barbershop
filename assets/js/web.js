@@ -50,7 +50,7 @@
 
   /* ---------- Apariciones y vídeos que solo trabajan a la vista ---------- */
   const ob = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vista'); if (e.target.matches('.neon')) e.target.classList.add('encendido'); ob.unobserve(e.target); } }), { threshold: .04, rootMargin: '0px 0px -4% 0px' });
-  $$('.ap,.luces,.neon').forEach(e => ob.observe(e));
+  $$('.ap,.luces,.cielo,.neon').forEach(e => ob.observe(e));
   let pausado = quieto;
   const vo = new IntersectionObserver(es => es.forEach(({ target: v, isIntersecting: s }) => { if (s) { if (!v.src && v.dataset.src) v.src = v.dataset.src; if (!pausado) v.play().catch(() => {}); } else v.pause(); }), { rootMargin: '120px' });
   $$('video[data-src]').forEach(v => vo.observe(v));

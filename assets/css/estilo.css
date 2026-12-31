@@ -325,6 +325,17 @@ button,select{font:inherit;color:inherit}button{cursor:pointer}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.cinta div,.franja{animation:none}.js .ap{opacity:1;transform:none}::view-transition-new(root){animation:none}.tubo .gira{display:none}.tubo .quieto{display:block}}
 @media(max-width:350px){.nav .estado .tubo{display:none}.nav .estado b{font-size:.7rem}}
 
+/* El techo de hexágonos sobre la lista de servicios */
+.entra{padding-top:0;overflow:hidden;isolation:isolate;background:#0a0a0c}
+.cielo{position:relative;height:clamp(250px,33vw,600px)}
+.cielo svg.techo{position:absolute;left:-16%;top:0;width:132%;max-width:none;height:112%;transform:perspective(900px) rotateX(-50deg);transform-origin:50% 0;-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}
+.cielo::after{content:"";position:absolute;z-index:-1;left:0;right:0;top:30%;height:150%;background:radial-gradient(50% 50% at 50% 42%,rgba(214,236,240,.2),transparent);opacity:0;transition:opacity 1.2s .5s}.cielo.vista::after{opacity:1}
+.entra .tit{max-width:none;margin-top:clamp(-11.5rem,-10.5vw,-4rem);margin-bottom:clamp(1.6rem,3vw,2.8rem);text-align:center;justify-items:center;position:relative}.entra .tit .h1{max-width:none;font-size:clamp(2.7rem,6.3vw,5.6rem)}
+@media(max-width:760px){.cielo svg.techo{left:-75%;width:250%}.entra .tit{margin-top:-4.6rem;gap:.8rem}}
+
+/* Tableta: margen para que los iconos laterales no pisen el contenido */
+@media(min-width:761px) and (max-width:1240px){:root{--pad:68px}}
+
 /* Cabeceras en móvil: se adaptan a la altura real, con la barra del navegador a la vista. Va al final para mandar sobre lo anterior. */
 @media(max-width:760px){
 .nav{background:linear-gradient(#0a0a0c 62%,rgba(10,10,12,.72) 82%,transparent)}.nav.fija{background:#0a0a0c;box-shadow:0 1px 0 var(--linea)}
