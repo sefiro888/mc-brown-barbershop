@@ -1,0 +1,16 @@
+FOTOS DE ANTES Y DESPUÉS
+
+Guarda aquí las dos fotos con estos nombres (jpg, webp o png, las dos del mismo tipo y mejor en vertical 4:5):
+
+  corte-de-pelo-1-antes.jpg       corte-de-pelo-1-despues.jpg
+  corte-de-pelo-2-antes.jpg       corte-de-pelo-2-despues.jpg
+
+Cada página tiene dos huecos (1 y 2). Principio del nombre según la página:
+  corte-de-pelo, corte-premium, corte-barba-lavado, arreglo-de-barba,
+  arreglo-de-cejas, degradados, disenos, cambio-de-look
+
+Después ejecuta:  python herramientas/build.py
+La frase «Aquí iría un antes y un después» desaparece sola.
+
+Los archivos que empiezan por «ejemplo-» son fotos libres de otras personas, puestas de muestra.
+En cuanto guardes aquí tus dos fotos, sustituyen al ejemplo. Autores y licencias: ejemplos.json
