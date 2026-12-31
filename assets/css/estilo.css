@@ -294,6 +294,8 @@ button,select{font:inherit;color:inherit}button{cursor:pointer}
 /* La agenda llega en blanco: esta capa la pasa a oscuro sin tocarla, salvo la franja superior, que ya es negra */
 .res .noche{position:absolute;left:0;right:0;top:32px;height:calc(var(--hi,100%) - 32px);pointer-events:none;-webkit-backdrop-filter:invert(.92) hue-rotate(180deg) brightness(1.45);backdrop-filter:invert(.92) hue-rotate(180deg) brightness(1.45)}
 .res .telon{position:absolute;inset:0;z-index:3;overflow:hidden;pointer-events:none}.res .telon .verja{pointer-events:auto;transition:transform 1.15s cubic-bezier(.62,.02,.24,1);transform:none}.res .telon.arriba .verja{transform:translate3d(0,-105%,0)}.res .telon.arriba{visibility:hidden;transition:visibility 0s 1.2s}
+/* Mientras la persiana tapa o baja, la agenda no se ve: así no asoma el blanco de la carga */
+.res:has(.telon:not(.arriba)) :is(.marco iframe,.noche){opacity:0}
 .res .aviso{position:absolute;z-index:3;left:0;right:0;bottom:2.4rem;display:grid;justify-items:center;gap:.6rem;padding:0 1rem;text-align:center}.res .aviso p,.res .aviso a{background:var(--ink);padding:.6rem 1.2rem;font-weight:700}.res .aviso p{display:flex;align-items:center;gap:.8rem;color:var(--tiza)}.res .aviso .tubo{width:20px;height:46px}
 .res .cerrar{position:absolute;right:0;top:0;z-index:5;width:52px;height:52px;border:0;background:var(--tiza);color:var(--ink);font-size:1.6rem;line-height:1}
 
