@@ -333,6 +333,11 @@ button,select{font:inherit;color:inherit}button{cursor:pointer}
 .entra .tit{max-width:none;margin-top:clamp(-11.5rem,-10.5vw,-4rem);margin-bottom:clamp(1.6rem,3vw,2.8rem);text-align:center;justify-items:center;position:relative}.entra .tit .h1{max-width:none;font-size:clamp(2.7rem,6.3vw,5.6rem)}
 @media(max-width:760px){.cielo svg.techo{left:-75%;width:250%}.entra .tit{margin-top:-4.6rem;gap:.8rem}}
 
+/* Menú de ordenador con siete entradas */
+@media(min-width:1680px) and (max-width:2099px){.nav{gap:.7rem}.menu a,.menu button{padding-inline:.5rem}.nav-res{padding-inline:2rem 1.4rem}}
+@media(min-width:1680px) and (max-width:1859px){.menu a,.menu button{padding-inline:.38rem;font-size:1.06rem}}
+@media(min-width:1241px) and (max-width:1359px){.nav{gap:.45rem}.marca{width:128px}.nav .estado{gap:.6rem}.nav .estado b{letter-spacing:.05em}.menu a,.menu button{padding-inline:.26rem;font-size:.93rem}.nav-res{padding-inline:1.5rem .95rem}}
+
 /* Tableta: margen para que los iconos laterales no pisen el contenido */
 @media(min-width:761px) and (max-width:1240px){:root{--pad:68px}}
 
